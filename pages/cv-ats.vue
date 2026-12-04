@@ -195,10 +195,24 @@
       <article class="ats-cv__role">
         <div class="ats-cv__role-header">
           <div class="ats-cv__role-title">
-            IdomSoft
+            Public sector: Árfigyelő (GVH) and a state technology organisation
           </div>
           <div class="ats-cv__date">
             2023 - 2026
+          </div>
+        </div>
+        <ul class="ats-cv__bullets">
+          <li>2023 - 2024: platform work on Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
+          <li>2024 - 2026: senior architecture advisory to a state technology organisation on cloud infrastructure, operations, and platform strategy.</li>
+        </ul>
+      </article>
+      <article class="ats-cv__role">
+        <div class="ats-cv__role-header">
+          <div class="ats-cv__role-title">
+            IdomSoft
+          </div>
+          <div class="ats-cv__date">
+            2021 - 2023
           </div>
         </div>
         <ul class="ats-cv__bullets">

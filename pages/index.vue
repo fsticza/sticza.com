@@ -223,10 +223,16 @@
               <p class="project-detail">
                 <strong>Role:</strong> {{ project.role }}
               </p>
-              <p class="project-detail">
+              <p
+                v-if="project.stack"
+                class="project-detail"
+              >
                 <strong>Tech stack:</strong> {{ project.stack.join(', ') }}
               </p>
-              <p class="project-detail">
+              <p
+                v-if="project.impact"
+                class="project-detail"
+              >
                 <strong>Impact / outcome:</strong> {{ project.impact }}
               </p>
               <ul
@@ -550,18 +556,18 @@ const projects = [
     ]
   },
   {
-    name: 'IdomSoft',
-    dateRange: '2023 - 2026',
-    description: 'Platform engineering and architecture consulting focused on cloud-native delivery and operational foundations.',
-    stack: ['Oracle Cloud', 'Kubernetes', 'GitOps', 'ArgoCD', 'Helm', 'Terraform', 'Node.js', 'TypeScript', 'React'],
-    role: 'Platform Engineering & Architecture Consultant',
-    impact: 'Redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations for high-volume, reliable public service delivery.',
-    highlights: [
-      'Problem: the Hungarian election system (the former Electoral Information System) needed stronger reliability and scalability to handle sustained high request volumes.',
-      'Approach: redesigned the platform architecture and implemented the full frontend while shaping cloud infrastructure and operational practices.',
-      'Outcome: enabled the system to reliably handle millions of requests per day without operational glitches.'
-    ],
-    link: 'https://idomsoft.hu/'
+    name: 'State technology organisation',
+    dateRange: '2024 - 2026',
+    description: 'Senior architecture advisory for a Hungarian state technology organisation.',
+    role: 'Senior Architecture Advisor',
+    impact: 'Advised on cloud infrastructure, operations, and platform strategy.'
+  },
+  {
+    name: 'Árfigyelő (Hungarian Competition Authority)',
+    dateRange: '2023 - 2024',
+    description: 'Platform work on the national grocery price comparison service, which compares prices across the major retail chains.',
+    role: 'Platform Engineer',
+    link: 'https://arfigyelo.gvh.hu/'
   },
   {
     name: 'Fizz',
@@ -591,6 +597,20 @@ const projects = [
       'Outcome: enabled robust real-time communication and integration with multiple insurance partners.'
     ],
     link: 'https://www.netrisk.hu/'
+  },
+  {
+    name: 'IdomSoft',
+    dateRange: '2021 - 2023',
+    description: 'Architecture redesign and full frontend implementation for the Hungarian election system on a cloud-native platform.',
+    stack: ['Oracle Cloud', 'Kubernetes', 'GitOps', 'ArgoCD', 'Helm', 'Terraform', 'Node.js', 'TypeScript', 'React'],
+    role: 'Architect & Frontend Engineer',
+    impact: 'Redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations for high-volume, reliable public service delivery.',
+    highlights: [
+      'Problem: the Hungarian election system (the former Electoral Information System) needed stronger reliability and scalability to handle sustained high request volumes.',
+      'Approach: redesigned the platform architecture and implemented the full frontend while shaping cloud infrastructure and operational practices.',
+      'Outcome: enabled the system to reliably handle millions of requests per day without operational glitches.'
+    ],
+    link: 'https://idomsoft.hu/'
   },
   {
     name: 'Magyar Bankholding',
