@@ -51,7 +51,7 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Problem: a slow and flaky third-party search provider, unclear service boundaries, and an hour-long path from commit to the development environment. Replaced the search provider with an Azure AI Search implementation behind an adapter pattern - major speed gains and several hundred thousand USD in annual savings - and led the microservice platform redesign around observability and API design-first governance.</li>
+          <li>Problem: a slow and flaky third-party search provider, unclear service boundaries, and an hour-long path from commit to the development environment. Replaced the search provider with Azure AI Search vector search over Azure OpenAI embeddings, behind an adapter pattern - major speed gains and several hundred thousand USD in annual savings - and led the microservice platform redesign around observability and API design-first governance.</li>
           <li>Cut CI feedback to the development environment from roughly 1 hour to about 6 minutes; stood up new feature teams and the platform team to carry the work forward.</li>
         </ul>
       </article>
@@ -225,11 +225,11 @@
       </h2>
       <ul class="ats-cv__skills">
         <li>Customer-facing: problem discovery and scoping, translating business workflows into systems, stakeholder communication from engineers to leadership, enabling and mentoring client teams</li>
-        <li>Applied AI: LLM orchestration, agentic workflows, model routing and spend governance, PII redaction and DLP boundaries, quality gates for AI-authored code</li>
+        <li>Applied AI: LLM orchestration, agentic workflows, embeddings and vector search, model routing and spend governance, PII redaction and DLP boundaries, quality gates for AI-authored code</li>
         <li>Integration: Kafka, IBM MQ, NATS, OpenAPI, AsyncAPI, REST APIs, partner and e-invoicing integrations, adapter-based provider replacement</li>
-        <li>Full-stack: TypeScript, JavaScript, Node.js, Fastify, AJV, React, Vue.js, React Native</li>
+        <li>Full-stack: TypeScript, JavaScript, Node.js, Fastify, AJV, React, Vue.js, React Native; Python (scripting, Flask)</li>
         <li>Cloud / DevOps: Docker, Kubernetes, Terraform, ArgoCD, GitOps, Azure, Oracle Cloud, AWS</li>
-        <li>Data: PostgreSQL (row-level security), MongoDB, Redis, Azure AI Search</li>
+        <li>Data: PostgreSQL (row-level security), MongoDB, Redis, Azure AI Search (vector index)</li>
         <li>Domains: banking, insurance, public sector, ERP and FinOps</li>
       </ul>
     </section>
