@@ -565,8 +565,8 @@ const projects = [
   {
     name: 'Árfigyelő (Hungarian Competition Authority)',
     dateRange: '2023 - 2024',
-    description: 'Platform work on the national grocery price comparison service, which compares prices across the major retail chains.',
-    role: 'Platform Engineer',
+    description: 'Architecture, backend and frontend development of the national grocery price comparison service, which compares prices across the major retail chains.',
+    role: 'Architect & Full-Stack Engineer',
     link: 'https://arfigyelo.gvh.hu/'
   },
   {

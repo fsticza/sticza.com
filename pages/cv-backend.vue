@@ -62,7 +62,7 @@
           <li>Fizz (OTP Group), 2022 - 2026: redesigned and led implementation of the microservice platform (Node.js, Kafka, PostgreSQL, MongoDB, Redis) around clear service boundaries, production observability, and API design-first governance. Replaced the search provider behind an adapter pattern for major speed gains and several hundred thousand USD in annual savings; cut CI feedback from roughly 1 hour to about 6 minutes.</li>
           <li>Magyar Bankholding, 2021 - 2022: introduced API spec-driven development (OpenAPI, AsyncAPI) for Node.js and Fastify services over Kafka and IBM MQ, deployed on Azure and AWS, and helped build Internal Developer Platform foundations - service templates and internal packages - for faster, more consistent service start-up in a regulated banking environment.</li>
           <li>Netrisk, 2023 - 2025: designed and led implementation of a Kafka-based, event-driven Node.js insurance platform on Azure with GitOps delivery, giving reliable real-time integration with multiple insurance partners.</li>
-          <li>Public sector, 2023 - 2026: Árfigyelő platform work, then cloud and platform strategy advisory.</li>
+          <li>Public sector, 2023 - 2026: Árfigyelő architecture and full-stack build, then platform advisory.</li>
           <li>IdomSoft, 2021 - 2023: redesigned the architecture of the Hungarian election system, which now handles millions of requests per day without operational glitches.</li>
         </ul>
       </article>

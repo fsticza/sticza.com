@@ -65,7 +65,7 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>2023 - 2024: platform work on Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
+          <li>2023 - 2024: architecture, backend and frontend development of Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
           <li>2024 - 2026: senior architecture advisory to a state technology organisation on cloud infrastructure, operations, and platform strategy.</li>
         </ul>
       </article>
