@@ -136,12 +136,12 @@
             moduLedger (MONAD SYSTEMS) - ERP and FinOps platform
           </div>
           <div class="ats-cv__date">
-            2024 - Present
+            2026 - Present
           </div>
         </div>
         <ul class="ats-cv__bullets">
           <li>Mapped the contract-to-cash workflow that Hungarian service SMEs and government suppliers run by hand - contracts, timesheets, certificates of performance, billing - and turned it into 24 capability modules with approval trails and tamper-evident audit logs.</li>
-          <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment); 400+ merged pull requests over two years.</li>
+          <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment); 400+ merged pull requests.</li>
         </ul>
       </article>
     </section>
@@ -187,7 +187,8 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Delivered backend services, APIs, web and mobile applications across multiple production client engagements, advising startups and product teams on architecture while staying hands-on in their codebases.</li>
+          <li>Head of Development at Servo Movement, a startup running a remotely controlled charging network for light electric vehicles: built the Node.js and MongoDB backend, MQTT device communication and a responsive Vue.js PWA, ran the hosting, and later added a blockchain-based contract workflow and a fleet management product.</li>
+          <li>Delivered backend services, APIs, web and mobile applications for other clients, advising their teams on architecture.</li>
         </ul>
       </article>
 
@@ -209,7 +210,7 @@
           Node.js, Vue.js, Backbone.js, Webpack, Redis, MongoDB, AWS
         </p>
         <ul class="ats-cv__bullets">
-          <li>Led the 12-engineer JavaScript division delivering social and e-commerce products, staying hands-on across Node.js services, frontend frameworks, and AWS infrastructure; reformed recruitment and built a company-wide mentoring network.</li>
+          <li>Led the 12-engineer JavaScript division for social and e-commerce products, hands-on across Node.js, frontend and AWS; reformed recruitment and built a mentoring network.</li>
         </ul>
       </article>
 
@@ -228,7 +229,7 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Frontend and web application engineering across product (LogMeIn BoldChat), social, portal, and utility-sector client systems.</li>
+          <li>Frontend and web application engineering, including LogMeIn BoldChat.</li>
         </ul>
       </article>
     </section>
@@ -238,10 +239,10 @@
         Skills
       </h2>
       <ul class="ats-cv__skills">
-        <li>Customer-facing: problem discovery and scoping, translating business workflows into systems, stakeholder communication from engineers to leadership, enabling and mentoring client teams</li>
+        <li>Customer-facing: discovery and scoping, turning business workflows into systems, stakeholder communication, mentoring client teams</li>
         <li>Applied AI: LLM orchestration, agentic workflows, embeddings and vector search, model routing and spend governance, PII redaction and DLP boundaries, quality gates for AI-authored code</li>
-        <li>Integration: Kafka, IBM MQ, NATS, OpenAPI, AsyncAPI, REST APIs, partner and e-invoicing integrations, adapter-based provider replacement</li>
-        <li>Full-stack: TypeScript, JavaScript, Node.js, Fastify, AJV, React, Vue.js, React Native; Python (scripting, Flask)</li>
+        <li>Integration: Kafka, IBM MQ, NATS, MQTT, OpenAPI, AsyncAPI, REST APIs, partner integrations</li>
+        <li>Full-stack: TypeScript, Node.js, Fastify, React, Vue.js, React Native; Python (scripting, Flask)</li>
         <li>Cloud / DevOps: Docker, Kubernetes, Terraform, ArgoCD, GitOps, Azure, Oracle Cloud, AWS</li>
         <li>Data: PostgreSQL (row-level security), MongoDB, Redis, Azure AI Search (vector index)</li>
         <li>Domains: banking, insurance, public sector, ERP and FinOps</li>

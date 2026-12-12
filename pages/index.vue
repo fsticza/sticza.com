@@ -443,8 +443,9 @@ const experience = [
     company: 'Self-employed',
     dateRange: 'Jul 2017 - May 2021',
     summary: 'Independent JavaScript/TypeScript consulting across backend services, web apps, modernization work, and technical delivery.',
-    stack: ['JavaScript', 'TypeScript', 'Node.js', 'React', 'Vue.js', 'APIs'],
+    stack: ['JavaScript', 'TypeScript', 'Node.js', 'React', 'Vue.js', 'MQTT', 'MongoDB', 'APIs'],
     achievements: [
+      'Head of Development at Servo Movement, a startup running a remotely controlled charging network for light electric vehicles: built the Node.js and MongoDB backend, MQTT device communication and a responsive Vue.js PWA, ran the hosting, and later added a blockchain-based contract workflow and a fleet management product.',
       'Delivered backend services, APIs, and web applications across multiple production client engagements.',
       'Worked hands-on with Node.js, Redis, Kafka, MongoDB, OpenAPI, React, Vue.js, and React Native.',
       'Combined implementation, modernization, and technical leadership while staying close to delivery.'
@@ -544,7 +545,7 @@ const projects = [
   },
   {
     name: 'moduLedger (MONAD SYSTEMS)',
-    dateRange: '2024 - Present',
+    dateRange: '2026 - Present',
     description: 'A module-first ERP and FinOps platform for Hungarian service SMEs and government suppliers, covering the contract-to-cash workflow generic invoicing tools skip.',
     stack: ['TypeScript', 'Node.js', 'Fastify', 'PostgreSQL', 'React', 'NATS', 'Keycloak', 'OpenAPI', 'AsyncAPI', 'Kubernetes'],
     role: 'Architect & Principal Engineer',
@@ -552,7 +553,7 @@ const projects = [
     highlights: [
       'Problem: Hungarian service SMEs and government suppliers need contracts, timesheets, certificates of performance, and contract billing to hang together with an audit trail - the part generic invoicing tools leave out.',
       'Approach: module-first monorepo with capability-based vertical slices, spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations.',
-      'Outcome: sustained architecture ownership across two years and 400+ merged pull requests, with module boundaries and contract-generation discipline held as the system grew.'
+      'Outcome: sustained architecture ownership through 400+ merged pull requests, with module boundaries and contract-generation discipline held as the system grew.'
     ]
   },
   {

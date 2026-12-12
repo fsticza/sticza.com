@@ -85,9 +85,8 @@
           JavaScript, TypeScript, Node.js, React, Vue.js, APIs
         </p>
         <ul class="ats-cv__bullets">
-          <li>Delivered backend services, APIs, and web applications across multiple production client engagements.</li>
-          <li>Worked hands-on with Node.js, Redis, Kafka, MongoDB, OpenAPI, React, Vue.js, and React Native.</li>
-          <li>Combined implementation, modernization, and technical leadership while staying close to delivery.</li>
+          <li>Head of Development at Servo Movement, a startup running a remotely controlled charging network for light electric vehicles: built the Node.js and MongoDB backend, MQTT device communication and a responsive Vue.js PWA, ran the hosting, and later added a blockchain-based contract workflow and a fleet management product.</li>
+          <li>Delivered backend services, APIs, and web applications for other clients with Node.js, Redis, Kafka, OpenAPI, React, Vue.js, and React Native.</li>
         </ul>
       </article>
 
@@ -110,7 +109,6 @@
         </p>
         <ul class="ats-cv__bullets">
           <li>Led JavaScript delivery for social and e-commerce applications.</li>
-          <li>Combined architecture work with hands-on implementation and team mentoring.</li>
           <li>Worked across Node.js services, frontend frameworks, AWS infrastructure, and supporting build tooling.</li>
         </ul>
       </article>
@@ -134,7 +132,6 @@
         </p>
         <ul class="ats-cv__bullets">
           <li>Improved front-end code quality for BoldChat.</li>
-          <li>Worked on performance and user experience improvements in a product engineering environment.</li>
           <li>Delivered JavaScript, HTML5, and CSS3 changes using YUI, jQuery, Git, and SVN.</li>
         </ul>
       </article>
@@ -184,7 +181,7 @@
             moduLedger (MONAD SYSTEMS)
           </div>
           <div class="ats-cv__date">
-            2024 - Present
+            2026 - Present
           </div>
         </div>
         <ul class="ats-cv__bullets">
@@ -273,10 +270,10 @@
         <li>AI Engineering: LLM orchestration, agentic workflows, PII/DLP boundaries, AI code-quality gates</li>
         <li>Frontend / Mobile: React, Vue.js, React Native, HTML5, CSS3, plus IoT project experience</li>
         <li>Cloud / DevOps: Docker, Kubernetes, Terraform, ArgoCD, GitOps, Azure, Oracle Cloud, AWS</li>
-        <li>Messaging / APIs: Kafka, IBMMQ, OpenAPI, AsyncAPI, REST APIs</li>
+        <li>Messaging / APIs: Kafka, IBMMQ, MQTT, OpenAPI, AsyncAPI, REST APIs</li>
         <li>Databases: PostgreSQL, MongoDB, Redis</li>
         <li>FinOps / ERP domain: double-entry ledger, contract billing, AP automation, e-invoicing, audit trails</li>
-        <li>Leadership: system design, platform modernization, reliability and observability, spec-first API delivery, technical mentoring</li>
+        <li>Leadership: system design, platform modernization, reliability, spec-first APIs, mentoring</li>
       </ul>
     </section>
 

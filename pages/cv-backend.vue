@@ -32,7 +32,6 @@
         <li>PostgreSQL as the system of record for a 24-module ERP and FinOps platform: row-level security, tamper-evident audit trails, ledger, payments, and bank reconciliation.</li>
         <li>LLM pipelines built for sensitive data: a fail-closed PII service with reversible per-run tokenization and a hash-chained egress audit, per-project spend ceilings, and a pinned no-training provider allowlist.</li>
         <li>Cost outcome: several hundred thousand USD in annual savings from replacing a slow third-party search provider with an Azure AI Search implementation behind an adapter.</li>
-        <li>Delivery speed: CI feedback to the development environment cut from roughly 1 hour to about 6 minutes.</li>
       </ul>
     </section>
 
@@ -82,7 +81,8 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Delivered backend services and APIs across multiple production client engagements, hands-on with Node.js, Redis, Kafka, MongoDB, and OpenAPI.</li>
+          <li>Head of Development at Servo Movement, a light-EV charging network startup: Node.js and MongoDB backend, MQTT device communication, a Vue.js PWA, hosting, a blockchain-based contract workflow and fleet management.</li>
+          <li>Delivered backend services and APIs for other clients with Node.js, Redis, Kafka, and OpenAPI.</li>
         </ul>
       </article>
 
@@ -101,7 +101,7 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Led the 12-engineer JavaScript division for social and e-commerce products, hands-on across Node.js services, Redis, MongoDB, and AWS infrastructure.</li>
+          <li>Led the 12-engineer JavaScript division for social and e-commerce products, hands-on with Node.js, Redis, MongoDB and AWS.</li>
         </ul>
       </article>
 
@@ -132,12 +132,12 @@
             moduLedger (MONAD SYSTEMS) - ERP and FinOps platform
           </div>
           <div class="ats-cv__date">
-            2024 - Present
+            2026 - Present
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Architect and principal engineer of 24 capability modules across ledger, contract billing, timesheets, procurement, payments, bank reconciliation, and tax, with approval trails and tamper-evident audit logs.</li>
-          <li>Spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, NATS, and Keycloak; e-invoicing integrations with Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the Hungarian tax authority's test environment. 400+ merged pull requests over two years.</li>
+          <li>Architect and principal engineer of 24 capability modules across ledger, contract billing, timesheets, procurement, payments, bank reconciliation, and tax, with tamper-evident audit logs.</li>
+          <li>Spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, NATS, and Keycloak; e-invoicing integrations with Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter tested against NAV's test environment; 400+ merged pull requests.</li>
         </ul>
       </article>
       <article class="ats-cv__role">
@@ -150,8 +150,8 @@
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Built an agent-based platform that turns a task note into a reviewed pull request against production repositories: Fastify and TypeScript services, PostgreSQL with Kysely, and a React operator UI.</li>
-          <li>All model traffic crosses a fail-closed PII service - deterministic Hungarian and English recognizers, reversible tokenization, hash-chained egress audit - so no un-redacted data leaves the boundary; spend ceilings and dashboards for review pass rate and change-failure rate.</li>
+          <li>Built an agent platform that turns a task note into a reviewed pull request: Fastify and TypeScript services, PostgreSQL with Kysely, and a React operator UI.</li>
+          <li>All model traffic crosses a fail-closed PII service (Hungarian and English recognizers, reversible tokenization, hash-chained egress audit), with spend ceilings and dashboards for review pass rate and change-failure rate.</li>
         </ul>
       </article>
     </section>
@@ -163,10 +163,10 @@
       <ul class="ats-cv__skills">
         <li>Backend: Node.js, TypeScript, JavaScript, Fastify, AJV, REST APIs, OpenAPI, AsyncAPI, Vitest, Jest</li>
         <li>Data: PostgreSQL (row-level security, Kysely), Redis, MongoDB, Azure AI Search</li>
-        <li>Messaging: Kafka, IBM MQ, NATS</li>
+        <li>Messaging: Kafka, IBM MQ, NATS, MQTT</li>
         <li>Cloud / DevOps: AWS, Azure, Oracle Cloud, Docker, Kubernetes, Terraform, ArgoCD, GitOps</li>
         <li>Applied AI: LLM orchestration, model routing and spend governance, PII redaction and DLP boundaries</li>
-        <li>Finance domain: double-entry ledger, AP automation, payments, bank reconciliation, e-invoicing, audit trails</li>
+        <li>Finance: double-entry ledger, AP automation, payments, bank reconciliation, e-invoicing, audit trails</li>
       </ul>
     </section>
 

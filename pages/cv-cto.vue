@@ -1,5 +1,5 @@
 <template>
-  <main class="ats-cv">
+  <main class="ats-cv ats-cv--cto">
     <header class="ats-cv__header">
       <h1 class="ats-cv__name">
         Ferenc Sticza
@@ -37,7 +37,7 @@
         <li>Ran CTO hiring for Netrisk end to end: interviewed candidates, selected the CTO, then coached them into the role.</li>
         <li>At Fizz (OTP Group), stood up new feature teams and the platform team and defined the platform foundations they build on.</li>
         <li>Consistent engineering outcomes: several hundred thousand USD in annual savings from search modernization, CI feedback cut from roughly 1 hour to about 6 minutes, and the Hungarian election system re-architected to handle millions of requests per day.</li>
-        <li>Own the architecture of moduLedger, a 24-module ERP and FinOps platform, across two years of continuous delivery - long-horizon product ownership alongside the client work.</li>
+        <li>Own the architecture of moduLedger, a 24-module ERP and FinOps platform in continuous delivery since early 2026 - product ownership alongside the client work.</li>
         <li>Long-term trust: repeatedly re-engaged by clients and sought out by former colleagues - a steady signal of teams that do their best work with me.</li>
       </ul>
     </section>
@@ -91,6 +91,7 @@
           Technical leadership, team building, JavaScript, TypeScript, Node.js, React, Vue.js
         </p>
         <ul class="ats-cv__bullets">
+          <li>Head of Development at Servo Movement, a startup running a remotely controlled charging network for light electric vehicles: built the Node.js and MongoDB backend, MQTT device communication and a responsive Vue.js PWA, ran the hosting, and later added a blockchain-based contract workflow and a fleet management product.</li>
           <li>Advised startups and product teams on architecture, delivery, and how to build and grow their engineering staff.</li>
           <li>Combined hands-on delivery with technical leadership and mentoring across multiple client engagements.</li>
           <li>Built the reputation and relationships that later turned into recurring, multi-year engagements.</li>
@@ -182,14 +183,14 @@
             moduLedger (MONAD SYSTEMS)
           </div>
           <div class="ats-cv__date">
-            2024 - Present
+            2026 - Present
           </div>
         </div>
         <ul class="ats-cv__bullets">
           <li>Architect and principal engineer of a module-first ERP and FinOps platform - 24 capability modules spanning ledger, contract billing, timesheets, procurement, payments, bank reconciliation, tax, and payroll posting.</li>
           <li>Modelled the workflow generic invoicing tools skip: contracts to projects to timesheets to certificates of performance to contract billing, with approval trails and tamper-evident audit logs suitable for public-sector and tender-facing work.</li>
           <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment).</li>
-          <li>Sustained architecture ownership across two years and 400+ merged pull requests, holding module boundaries and contract-generation discipline as the system grew.</li>
+          <li>Sustained architecture ownership through 400+ merged pull requests, holding module boundaries and contract-generation discipline as the system grew.</li>
         </ul>
       </article>
       <article class="ats-cv__role">
@@ -298,3 +299,15 @@ export default {
 </script>
 
 <style lang="scss" src="~/assets/scss/pages/cv-ats.scss"></style>
+
+<style lang="scss">
+@media print {
+  // Keep headings on the same page as the entry they introduce.
+  .ats-cv--cto .ats-cv__section-title,
+  .ats-cv--cto .ats-cv__role-header,
+  .ats-cv--cto .ats-cv__meta {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+}
+</style>
