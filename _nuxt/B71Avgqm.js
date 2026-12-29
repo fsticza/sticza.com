@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{C as e,T as r,m as n,t}from"#entry";var i={},a={class:`cv-layout`},o=t(i,[[`render`,function(t,i){return e(),n(`div`,a,[r(t.$slots,`default`)])}]]);export{o as default};
