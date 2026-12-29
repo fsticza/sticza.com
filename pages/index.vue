@@ -553,7 +553,7 @@ const projects = [
     highlights: [
       'Problem: Hungarian service SMEs and government suppliers need contracts, timesheets, certificates of performance, and contract billing to hang together with an audit trail - the part generic invoicing tools leave out.',
       'Approach: module-first monorepo with capability-based vertical slices, spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations.',
-      'Outcome: sustained architecture ownership through 400+ merged pull requests, with module boundaries and contract-generation discipline held as the system grew.'
+      'Outcome: sustained architecture ownership through 1,600+ merged pull requests since February 2026, with module boundaries and contract-generation discipline held as the system grew.'
     ]
   },
   {

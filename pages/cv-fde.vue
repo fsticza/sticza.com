@@ -141,7 +141,7 @@
         </div>
         <ul class="ats-cv__bullets">
           <li>Mapped the contract-to-cash workflow that Hungarian service SMEs and government suppliers run by hand - contracts, timesheets, certificates of performance, billing - and turned it into 24 capability modules with approval trails and tamper-evident audit logs.</li>
-          <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment); 400+ merged pull requests.</li>
+          <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment); 1,600+ merged pull requests since February 2026.</li>
         </ul>
       </article>
     </section>

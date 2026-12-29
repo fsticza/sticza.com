@@ -190,7 +190,7 @@
           <li>Architect and principal engineer of a module-first ERP and FinOps platform - 24 capability modules spanning ledger, contract billing, timesheets, procurement, payments, bank reconciliation, tax, and payroll posting.</li>
           <li>Modelled the workflow generic invoicing tools skip: contracts to projects to timesheets to certificates of performance to contract billing, with approval trails and tamper-evident audit logs suitable for public-sector and tender-facing work.</li>
           <li>Spec-first Fastify services with generated OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, and e-invoicing integrations (Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter verified against the NAV test environment).</li>
-          <li>Sustained architecture ownership through 400+ merged pull requests, holding module boundaries and contract-generation discipline as the system grew.</li>
+          <li>Sustained architecture ownership through 1,600+ merged pull requests since February 2026, holding module boundaries and contract-generation discipline as the system grew.</li>
         </ul>
       </article>
       <article class="ats-cv__role">
