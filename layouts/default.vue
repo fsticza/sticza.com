@@ -63,7 +63,7 @@
       </nav>
     </header>
 
-    <nuxt />
+    <slot />
 
     <footer class="main-footer text-center">
       <div class="container">
@@ -78,14 +78,8 @@
   </div>
 </template>
 
-<script>
-export default {
-  name: 'DefaultLayout'
-}
-</script>
-
 <style lang="scss">
-@import './assets/scss/app';
+@import '~/assets/scss/app';
 
 body {
   min-height: 100vh;

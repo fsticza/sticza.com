@@ -1,16 +1,12 @@
 <template>
   <div class="cv-layout">
-    <nuxt />
+    <slot />
   </div>
 </template>
 
-<script>
-export default {
-  name: 'CvLayout'
-}
-</script>
-
 <style lang="scss">
+@import '~/assets/scss/app';
+
 .cv-layout {
   min-height: 100vh;
 }

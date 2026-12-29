@@ -356,7 +356,7 @@
   </main>
 </template>
 
-<script>
+<script setup>
 const pageTitle = 'Ferenc Sticza | Principal / Staff Software Engineer'
 const pageDescription = 'Principal / Staff software engineer focused on platform and full-stack TypeScript systems, with 20+ years of delivery, several hundred thousand USD in annual savings, CI feedback cut from about 1 hour to 6 minutes, and systems built for millions of requests per day.'
 
@@ -670,38 +670,18 @@ const contact = [
   }
 ]
 
-export default {
-  data() {
-    return {
-      profile,
-      heroFacts,
-      proofPoints,
-      skillGroups,
-      experience,
-      projects,
-      contact
-    }
-  },
-  head() {
-    return {
-      title: pageTitle,
-      meta: [
-        { hid: 'description', name: 'description', content: pageDescription },
-        { hid: 'og:title', property: 'og:title', content: pageTitle },
-        { hid: 'og:description', property: 'og:description', content: pageDescription },
-        { hid: 'og:url', property: 'og:url', content: 'https://sticza.com' }
-      ]
-    }
-  },
-  computed: {
-    featuredExperience() {
-      return this.experience.filter(entry => !entry.compact)
-    },
-    earlierExperience() {
-      return this.experience.filter(entry => entry.compact)
-    }
-  }
-}
+const featuredExperience = experience.filter(entry => !entry.compact)
+const earlierExperience = experience.filter(entry => entry.compact)
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription,
+  ogUrl: 'https://sticza.com'
+})
 </script>
 
-<style lang="scss" src="~/assets/scss/pages/index.scss"></style>
+<style lang="scss">
+@import '~/assets/scss/pages/index';
+</style>

@@ -4,11 +4,13 @@
 set -e
 
 # build
-npm run generate:gh-pages
+npm run generate
+
+# dist is a symlink to .output/public, so copy before changing directory
+cp CNAME dist/
 
 # navigate into the build output directory
 cd dist
-cp ../CNAME .
 # if you are deploying to a custom domain
 # echo 'www.example.com' > CNAME
 

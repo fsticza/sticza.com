@@ -181,26 +181,23 @@
   </main>
 </template>
 
-<script>
+<script setup>
 const pageTitle = 'Ferenc Sticza | Backend Engineer CV'
 const pageDescription = 'Backend Engineer CV for Ferenc Sticza - Node.js, TypeScript, and PostgreSQL services for banking, insurance, and finance-operations products, with governed LLM pipelines for sensitive data.'
 
-export default {
-  layout: 'cv',
-  head() {
-    return {
-      title: pageTitle,
-      meta: [
-        { hid: 'description', name: 'description', content: pageDescription },
-        { hid: 'og:title', property: 'og:title', content: pageTitle },
-        { hid: 'og:description', property: 'og:description', content: pageDescription }
-      ]
-    }
-  }
-}
+definePageMeta({ layout: 'cv' })
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription
+})
 </script>
 
-<style lang="scss" src="~/assets/scss/pages/cv-ats.scss"></style>
+<style lang="scss">
+@import '~/assets/scss/pages/cv-ats';
+</style>
 
 <style lang="scss">
 @media print {

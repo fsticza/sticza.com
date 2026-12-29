@@ -6,17 +6,19 @@
 
 ``` bash
 # install dependencies
-$ yarn install
+$ npm ci
 
 # serve with hot reload at localhost:3000
-$ yarn run dev
+$ npm run dev
 
-# build for production and launch server
-$ yarn run build
-$ yarn start
+# generate the static site into .output/public (dist links to it)
+$ npm run generate
 
-# generate static project
-$ yarn run generate
+# serve the generated site locally
+$ npm start
+
+# lint
+$ npm run lint
 ```
 
-For detailed explanation on how things work, checkout [Nuxt.js docs](https://nuxtjs.org).
+For detailed explanation on how things work, checkout [Nuxt docs](https://nuxt.com/docs/4.x).
