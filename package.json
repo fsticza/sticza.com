@@ -9,7 +9,6 @@
     "build": "nuxt build",
     "start": "nuxt start",
     "generate": "nuxt generate",
-    "imagemin": "node ./imagemin.js",
     "lint": "eslint --ext .js,.vue --ignore-path .gitignore .",
     "pdf": "npm run generate && \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless --disable-gpu --run-all-compositor-stages-before-draw --virtual-time-budget=5000 --no-pdf-header-footer --print-to-pdf=\"$PWD/static/Ferenc-Sticza-CV.pdf\" \"file://$PWD/dist/index.html\"",
     "pdf:ats": "npm run generate && \"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless --disable-gpu --run-all-compositor-stages-before-draw --virtual-time-budget=5000 --no-pdf-header-footer --print-to-pdf=\"$PWD/static/Ferenc-Sticza-ATS-CV.pdf\" \"file://$PWD/dist/cv-ats/index.html\"",
@@ -34,11 +33,22 @@
     "eslint": "^7.32",
     "eslint-loader": "^4.0.2",
     "eslint-plugin-vue": "^8.5.0",
-    "imagemin": "^8.0.1",
-    "imagemin-jpegtran": "^7.0.0",
-    "imagemin-pngquant": "^9.0.1",
+    "nodemon": "^3.1.15",
     "sass": "^1.49.7",
-    "nodemon": "^2.0.6",
-    "sass-loader": "^10.1.1"
+    "sass-loader": "^10.1.1",
+    "webpack": "^4.47.0"
+  },
+  "overrides": {
+    "cookie": "^0.7.2",
+    "defu": "^6.1.7",
+    "serialize-javascript": "^7.1.7",
+    "tar": "^8.2.3",
+    "tmp": "^0.2.7",
+    "watchpack-chokidar2": {
+      "chokidar": "^3.6.0"
+    },
+    "webpack": {
+      "micromatch": "^4.0.8"
+    }
   }
 }
