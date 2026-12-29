@@ -58,28 +58,16 @@
       <article class="ats-cv__role">
         <div class="ats-cv__role-header">
           <div class="ats-cv__role-title">
-            Public sector: Árfigyelő (GVH) and a state technology organisation
+            IdomSoft - Hungarian election system, Árfigyelő
           </div>
           <div class="ats-cv__date">
-            2023 - 2026
+            2021 - 2026
           </div>
         </div>
         <ul class="ats-cv__bullets">
+          <li>2021 - 2023: a national public-sector system (the former Electoral Information System) that had to stay reliable under sustained high request volumes. Redesigned the architecture and implemented the full frontend on the client's Oracle Cloud and Kubernetes/GitOps stack; the system now handles millions of requests per day without operational glitches.</li>
           <li>2023 - 2024: architecture, backend and frontend development of Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
-          <li>2024 - 2026: senior architecture advisory to a state technology organisation on cloud infrastructure, operations, and platform strategy.</li>
-        </ul>
-      </article>
-      <article class="ats-cv__role">
-        <div class="ats-cv__role-header">
-          <div class="ats-cv__role-title">
-            IdomSoft - Hungarian election system
-          </div>
-          <div class="ats-cv__date">
-            2021 - 2023
-          </div>
-        </div>
-        <ul class="ats-cv__bullets">
-          <li>Problem: a national public-sector system (the former Electoral Information System) that had to stay reliable under sustained high request volumes. Redesigned the architecture and implemented the full frontend on the client's Oracle Cloud and Kubernetes/GitOps stack; the system now handles millions of requests per day without operational glitches.</li>
+          <li>2024 - 2026: senior architecture advisory on cloud infrastructure, operations, and platform strategy.</li>
         </ul>
       </article>
       <article class="ats-cv__role">

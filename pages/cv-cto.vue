@@ -210,29 +210,17 @@
       <article class="ats-cv__role">
         <div class="ats-cv__role-header">
           <div class="ats-cv__role-title">
-            Public sector: Árfigyelő (GVH) and a state technology organisation
-          </div>
-          <div class="ats-cv__date">
-            2023 - 2026
-          </div>
-        </div>
-        <ul class="ats-cv__bullets">
-          <li>2023 - 2024: architecture, backend and frontend development of Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
-          <li>2024 - 2026: senior architecture advisory to a state technology organisation on cloud infrastructure, operations, and platform strategy.</li>
-        </ul>
-      </article>
-      <article class="ats-cv__role">
-        <div class="ats-cv__role-header">
-          <div class="ats-cv__role-title">
             IdomSoft
           </div>
           <div class="ats-cv__date">
-            2021 - 2023
+            2021 - 2026
           </div>
         </div>
         <ul class="ats-cv__bullets">
-          <li>Redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations.</li>
-          <li>Enabled the system to reliably handle millions of requests per day without operational glitches.</li>
+          <li>2021 - 2023: redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations.</li>
+          <li>Enabled the election system to reliably handle millions of requests per day without operational glitches.</li>
+          <li>2023 - 2024: architecture, backend and frontend development of Árfigyelő (arfigyelo.gvh.hu), the Hungarian Competition Authority's national grocery price comparison service.</li>
+          <li>2024 - 2026: senior architecture advisory on cloud infrastructure, operations, and platform strategy.</li>
         </ul>
       </article>
       <article class="ats-cv__role">

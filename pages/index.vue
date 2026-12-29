@@ -557,20 +557,6 @@ const projects = [
     ]
   },
   {
-    name: 'State technology organisation',
-    dateRange: '2024 - 2026',
-    description: 'Senior architecture advisory for a Hungarian state technology organisation.',
-    role: 'Senior Architecture Advisor',
-    impact: 'Advised on cloud infrastructure, operations, and platform strategy.'
-  },
-  {
-    name: 'Árfigyelő (Hungarian Competition Authority)',
-    dateRange: '2023 - 2024',
-    description: 'Architecture, backend and frontend development of the national grocery price comparison service, which compares prices across the major retail chains.',
-    role: 'Architect & Full-Stack Engineer',
-    link: 'https://arfigyelo.gvh.hu/'
-  },
-  {
     name: 'Fizz',
     dateRange: '2022 - 2026',
     description: 'Hands-on principal engineering contribution across platform redesign, microservice architecture, team enablement, and implementation for a high-performance product platform.',
@@ -586,6 +572,22 @@ const projects = [
     link: 'https://fizz.hu/'
   },
   {
+    name: 'IdomSoft',
+    dateRange: '2021 - 2026',
+    description: 'Architecture redesign and full frontend implementation for the Hungarian election system on a cloud-native platform, then the national grocery price comparison service and senior architecture advisory.',
+    stack: ['Oracle Cloud', 'Kubernetes', 'GitOps', 'ArgoCD', 'Helm', 'Terraform', 'Node.js', 'TypeScript', 'React'],
+    role: 'Architect & Full-Stack Engineer',
+    impact: 'Redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations for high-volume, reliable public service delivery.',
+    highlights: [
+      'Problem: the Hungarian election system (the former Electoral Information System) needed stronger reliability and scalability to handle sustained high request volumes.',
+      'Approach: redesigned the platform architecture and implemented the full frontend while shaping cloud infrastructure and operational practices.',
+      'Outcome: enabled the system to reliably handle millions of requests per day without operational glitches.',
+      'Árfigyelő (arfigyelo.gvh.hu), 2023 - 2024: architecture, backend and frontend development of the Hungarian Competition Authority\'s price comparison service, which compares prices across the major retail chains.',
+      'Advisory, 2024 - 2026: advised on cloud infrastructure, operations, and platform strategy.'
+    ],
+    link: 'https://idomsoft.hu/'
+  },
+  {
     name: 'Netrisk',
     dateRange: '2023 - 2025',
     description: 'Led design and implementation of a modern event-driven insurance platform on Azure, focused on reliability, extensibility, and partner integrations.',
@@ -598,20 +600,6 @@ const projects = [
       'Outcome: enabled robust real-time communication and integration with multiple insurance partners.'
     ],
     link: 'https://www.netrisk.hu/'
-  },
-  {
-    name: 'IdomSoft',
-    dateRange: '2021 - 2023',
-    description: 'Architecture redesign and full frontend implementation for the Hungarian election system on a cloud-native platform.',
-    stack: ['Oracle Cloud', 'Kubernetes', 'GitOps', 'ArgoCD', 'Helm', 'Terraform', 'Node.js', 'TypeScript', 'React'],
-    role: 'Architect & Frontend Engineer',
-    impact: 'Redesigned the architecture and implemented the full frontend of the Hungarian election system (the former Electoral Information System), strengthening cloud-native platform foundations for high-volume, reliable public service delivery.',
-    highlights: [
-      'Problem: the Hungarian election system (the former Electoral Information System) needed stronger reliability and scalability to handle sustained high request volumes.',
-      'Approach: redesigned the platform architecture and implemented the full frontend while shaping cloud infrastructure and operational practices.',
-      'Outcome: enabled the system to reliably handle millions of requests per day without operational glitches.'
-    ],
-    link: 'https://idomsoft.hu/'
   },
   {
     name: 'Magyar Bankholding',
