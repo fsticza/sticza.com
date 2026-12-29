@@ -5,7 +5,7 @@
     <div class="card-img-top article-top d-flex align-items-center">
       <img
         class="mx-auto d-block article-img"
-        :src="require(`~/assets/img/${src}`)"
+        :src="images[`../assets/img/${src}`]"
         loading="lazy"
         :height="height"
         alt="Logo"
@@ -37,6 +37,8 @@
 </template>
 
 <script>
+const images = import.meta.glob('../assets/img/*', { eager: true, query: '?url', import: 'default' })
+
 export default {
   props: {
     title: {
@@ -67,12 +69,15 @@ export default {
       type: Boolean,
       default: true
     }
+  },
+  data() {
+    return { images }
   }
 }
 </script>
 
 <style lang="scss">
-@import './assets/scss/abstracts/variables';
+@import '~/assets/scss/abstracts/variables';
 
 .article-top {
   height: 170px;

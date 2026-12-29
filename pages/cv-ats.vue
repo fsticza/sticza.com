@@ -288,23 +288,20 @@
   </main>
 </template>
 
-<script>
+<script setup>
 const pageTitle = 'Ferenc Sticza | ATS CV'
 const pageDescription = 'ATS-friendly CV for Ferenc Sticza, Principal / Staff Software Engineer focused on platform and full-stack TypeScript systems.'
 
-export default {
-  layout: 'cv',
-  head() {
-    return {
-      title: pageTitle,
-      meta: [
-        { hid: 'description', name: 'description', content: pageDescription },
-        { hid: 'og:title', property: 'og:title', content: pageTitle },
-        { hid: 'og:description', property: 'og:description', content: pageDescription }
-      ]
-    }
-  }
-}
+definePageMeta({ layout: 'cv' })
+
+useSeoMeta({
+  title: pageTitle,
+  description: pageDescription,
+  ogTitle: pageTitle,
+  ogDescription: pageDescription
+})
 </script>
 
-<style lang="scss" src="~/assets/scss/pages/cv-ats.scss"></style>
+<style lang="scss">
+@import '~/assets/scss/pages/cv-ats';
+</style>
