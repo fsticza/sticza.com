@@ -137,7 +137,7 @@
         </div>
         <ul class="ats-cv__bullets">
           <li>Architect and principal engineer of 24 capability modules across ledger, contract billing, timesheets, procurement, payments, bank reconciliation, and tax, with tamper-evident audit logs.</li>
-          <li>Spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, NATS, and Keycloak; e-invoicing integrations with Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter tested against NAV's test environment; 400+ merged pull requests.</li>
+          <li>Spec-first Fastify services generating OpenAPI and AsyncAPI clients, PostgreSQL with row-level security, NATS, and Keycloak; e-invoicing integrations with Szamlazz.hu, Billingo, and an in-house NAV Online Szamla adapter tested against NAV's test environment; 1,600+ merged pull requests.</li>
         </ul>
       </article>
       <article class="ats-cv__role">
