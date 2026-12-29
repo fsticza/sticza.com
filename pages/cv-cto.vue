@@ -253,6 +253,7 @@
         <li>Frontend / Mobile: React, Vue.js, React Native, plus IoT project experience</li>
         <li>Data: PostgreSQL, MongoDB, Redis</li>
         <li>FinOps / ERP domain: double-entry ledger, contract billing and revenue, accounts-payable automation, e-invoicing and tax compliance, approval workflows, tamper-evident audit trails</li>
+        <li>Languages: English (C1), Hungarian (native)</li>
       </ul>
     </section>
 

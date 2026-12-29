@@ -420,6 +420,10 @@ const skillGroups = [
   {
     title: 'Technical leadership',
     items: ['Hands-on technical leadership', 'System design', 'Platform modernization', 'Reliability and observability', 'Spec-first API delivery', 'Cross-team engineering enablement']
+  },
+  {
+    title: 'Languages',
+    items: ['English (C1)', 'Hungarian (native)']
   }
 ]
 

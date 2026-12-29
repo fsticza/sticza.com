@@ -234,6 +234,7 @@
         <li>Cloud / DevOps: Docker, Kubernetes, Terraform, ArgoCD, GitOps, Azure, Oracle Cloud, AWS</li>
         <li>Data: PostgreSQL (row-level security), MongoDB, Redis, Azure AI Search (vector index)</li>
         <li>Domains: banking, insurance, public sector, ERP and FinOps</li>
+        <li>Languages: English (C1), Hungarian (native)</li>
       </ul>
     </section>
 
