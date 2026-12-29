@@ -274,6 +274,7 @@
         <li>Databases: PostgreSQL, MongoDB, Redis</li>
         <li>FinOps / ERP domain: double-entry ledger, contract billing, AP automation, e-invoicing, audit trails</li>
         <li>Leadership: system design, platform modernization, reliability, spec-first APIs, mentoring</li>
+        <li>Languages: English (C1), Hungarian (native)</li>
       </ul>
     </section>
 

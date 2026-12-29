@@ -167,6 +167,7 @@
         <li>Cloud / DevOps: AWS, Azure, Oracle Cloud, Docker, Kubernetes, Terraform, ArgoCD, GitOps</li>
         <li>Applied AI: LLM orchestration, model routing and spend governance, PII redaction and DLP boundaries</li>
         <li>Finance: double-entry ledger, AP automation, payments, bank reconciliation, e-invoicing, audit trails</li>
+        <li>Languages: English (C1), Hungarian (native)</li>
       </ul>
     </section>
 
@@ -201,6 +202,11 @@ useSeoMeta({
 
 <style lang="scss">
 @media print {
+  // Tighter section gaps, so the last lines do not spill onto an extra page.
+  .ats-cv--backend .ats-cv__section {
+    margin-top: 1.1rem;
+  }
+
   // Keep a section heading on the same page as its first entry.
   .ats-cv--backend .ats-cv__section-title {
     break-after: avoid;
